@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="R Anish Reddy — AI &amp; Data Science Engineer, IIIT Bangalore">
+  <defs>
+    <linearGradient id="footer-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0F12" />
+      <stop offset="50%" stop-color="#13151B" />
+      <stop offset="100%" stop-color="#151116" />
+    </linearGradient>
+    <linearGradient id="footer-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6E1423" stop-opacity="0" />
+      <stop offset="28%" stop-color="#8A1C32" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#E5A9B7" stop-opacity="0.9" />
+      <stop offset="72%" stop-color="#8A1C32" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#6E1423" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="footer-clip">
+      <rect x="0" y="0" width="1200" height="84" rx="14" ry="14" />
+    </clipPath>
+    <style>
+      .footer-title {
+        font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.4px;
+        fill: #F4F5F7;
+      }
+      .footer-sub {
+        font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 400;
+        letter-spacing: 0.35px;
+        fill: #9BA3B2;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footer-clip)">
+    <rect x="0" y="0" width="1200" height="84" fill="url(#footer-bg)" />
+    <rect x="0" y="0" width="1200" height="2" fill="url(#footer-top)" />
+    <text x="600" y="36" text-anchor="middle" class="footer-title">R Anish Reddy  ·  AI &amp; Data Science Engineer  ·  IIIT Bangalore</text>
+    <text x="600" y="59" text-anchor="middle" class="footer-sub">Building reliable ML research, generative AI, and scalable software systems.</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="82.5" rx="13.25" ry="13.25" fill="none" stroke="#2A2E38" stroke-width="1.2" />
+</svg>
